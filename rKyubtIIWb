@@ -1,0 +1,24 @@
+```python
+import random
+
+# Generate a random list of 10 numbers
+random_list = [random.randint(1, 100) for _ in range(10)]
+print(random_list)
+
+# Reverse the list
+random_list.reverse()
+print(random_list)
+
+# Sort the list in ascending order
+random_list.sort()
+print(random_list)
+
+# Shuffle the list
+random.shuffle(random_list)
+print(random_list)
+
+# Find the maximum and minimum value in the list
+max_value = max(random_list)
+min_value = min(random_list)
+print(f"Max value: {max_value}, Min value: {min_value}")
+```
